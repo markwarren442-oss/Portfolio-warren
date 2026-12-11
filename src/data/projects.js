@@ -62,4 +62,17 @@ export const projects = [
     githubUrl: 'https://github.com/markwarren442-oss/Construction-inventory',
     figmaUrl: '#',
   },
+  {
+    id: 'dough-drizzle',
+    tag: 'NestJS · Supabase',
+    title: 'Dough & Drizzle',
+    desc: 'Web application built with NestJS and backed by a Supabase database for structured data storage, API-driven operations, and responsive user workflows.',
+    tech: [
+      { name: 'NestJS', icon: 'bx bx-server' },
+      { name: 'Supabase', icon: 'bx bx-data' },
+    ],
+    liveUrl: 'https://dough-drizzle-two.vercel.app/',
+    githubUrl: '#',
+    figmaUrl: '#',
+  },
 ];
